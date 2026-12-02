@@ -1,5 +1,5 @@
 <Response>
     <Dial>
-        <User>sip:+18001@MeeshoIN.byoc.aps1.pure.cloud:5060;transport=tcp</User>
+        <User>sip:+18001@ExotelIN.byoc.aps1.pure.cloud:5060;transport=tcp</User>
     </Dial>
 </Response>
