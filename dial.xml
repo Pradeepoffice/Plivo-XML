@@ -1,15 +1,5 @@
 <Response>
-    <Speak voice="Polly.Aditi" language="en-IN">
-        Welcome to Plivo Dialler.
-        <break time="500ms"/>
-        Please note that this is a middleware test call initiated from the Plivo dialler.
-        <break time="500ms"/>
-        This call may be recorded for quality and training purposes.
-        <break time="500ms"/>
-        We are now testing the call transfer to Middleware Team.
-    </Speak>
-
-    <Dial callerId="+918031149917">
-        <Number>+918050064807</Number>
+    <Dial>
+        <User>sip:+19001@MeeshoIN.byoc.aps1.pure.cloud</User>
     </Dial>
 </Response>
